@@ -8,6 +8,19 @@
     <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Software+Engineer+%26+Full-Stack+Developer;AI+%26+LLM+Evaluation+Team+Lead;Founder+%40+MARKETWALLA+%7C+UI%2FUX+Builder" alt="Typing Intro" />
   </p>
 
+  <!-- Quick Contact Badges -->
+  <p>
+    <a href="https://www.linkedin.com/in/neelesh-agarwal-726b41372" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:11agarwalneelesh@gmail.com">
+      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://github.com/11agarwalneelesh-design" target="_blank">
+      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    </a>
+  </p>
+
 </div>
 
 ## 👋 About Me
@@ -76,8 +89,18 @@ Hi, I'm **Neelesh Agarwal** — a Software Engineer, Full-Stack Developer, and U
 ## 🤝 Connect With Me
 
 <div align="center">
-  <a href="https://github.com/11agarwalneelesh-design">
+  <a href="https://www.linkedin.com/in/neelesh-agarwal-726b41372" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:11agarwalneelesh@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://github.com/11agarwalneelesh-design" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <br/><br/>
-  <img src="
+
+  <p>📩 <b>Email:</b> <a href="mailto:11agarwalneelesh@gmail.com">11agarwalneelesh@gmail.com</a></p>
+
+  <br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,50:203A43,100:0F2027&height=90&section=footer" width="100%" alt="Footer Wave" />
+</div>
